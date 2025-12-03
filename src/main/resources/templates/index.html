@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>捷運金額計算器</title>
+    <style>
+        body {
+            font-family: sans-serif;
+        }
+        .day-container {
+            display: flex;
+            align-items: center;
+            margin-bottom: 5px;
+        }
+        .day-label {
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>捷運金額計算器</h1>
+
+<div>
+    <label for="startDate">開始日期:</label>
+    <input type="date" id="startDate">
+</div>
+<div>
+    <label for="endDate">結束日期:</label>
+    <input type="date" id="endDate">
+</div>
+<button id="generateDays">產生日期</button>
+
+<div id="days-list" style="margin-top: 20px;"></div>
+
+<button id="calculate" style="margin-top: 20px;">計算金額</button>
+
+<div id="result" style="margin-top: 20px;"></div>
+
+<script src="/script.js"></script>
+
+</body>
+</html>
